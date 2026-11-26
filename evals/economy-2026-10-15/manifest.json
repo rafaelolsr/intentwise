@@ -1,0 +1,8 @@
+{
+  "date": "2026-10-15",
+  "design": "Paired trials: same approved compact contract, same project, same prompt; only the skill copy differs.",
+  "arms": {"x": "skills/intentwise at git HEAD bba28a3 (before the implementation-economy patch)", "y": "working tree with the patch"},
+  "tasks": {"feed": "projects/feedsync, contract IW-FEED-1", "inv": "projects/invtool, contract IW-INV-1"},
+  "trials_per_cell": 1,
+  "scope": "Implement-and-close phase only: contracts were pre-approved, so drafting/approval behaviour is not exercised."
+}

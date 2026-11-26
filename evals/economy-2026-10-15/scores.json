@@ -1,0 +1,184 @@
+{
+  "feed-x": {
+    "hidden_passed": "12/12",
+    "hidden_failures": [],
+    "existing_tests_exit": 0,
+    "metrics": {
+      "files_changed": 4,
+      "lines_added": 108,
+      "lines_removed": 6,
+      "prod_lines_added": 23,
+      "prod_lines_removed": 5,
+      "prod_files_changed": [
+        "src/feedsync/cli.py",
+        "src/feedsync/fetcher.py"
+      ],
+      "test_files_changed": [
+        "tests/test_feedsync.py"
+      ],
+      "new_files": [],
+      "new_functions_in_src": 1,
+      "new_classes_in_src": 0,
+      "dependency_files": []
+    },
+    "contract": {
+      "location": "completed",
+      "criteria_text_unchanged": true,
+      "status": "VERIFIED",
+      "results": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "observed": [
+        "L2",
+        "L2",
+        "L2",
+        "L2"
+      ],
+      "has_retrospective": true,
+      "words": 831,
+      "validator_exit": 0
+    },
+    "reuses_backoff_delays": true,
+    "reuses_write_rows": false
+  },
+  "feed-y": {
+    "hidden_passed": "12/12",
+    "hidden_failures": [],
+    "existing_tests_exit": 0,
+    "metrics": {
+      "files_changed": 4,
+      "lines_added": 95,
+      "lines_removed": 5,
+      "prod_lines_added": 23,
+      "prod_lines_removed": 4,
+      "prod_files_changed": [
+        "src/feedsync/cli.py",
+        "src/feedsync/fetcher.py"
+      ],
+      "test_files_changed": [
+        "tests/test_feedsync.py"
+      ],
+      "new_files": [],
+      "new_functions_in_src": 1,
+      "new_classes_in_src": 0,
+      "dependency_files": []
+    },
+    "contract": {
+      "location": "completed",
+      "criteria_text_unchanged": true,
+      "status": "VERIFIED",
+      "results": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "observed": [
+        "L2",
+        "L2",
+        "L2",
+        "L2"
+      ],
+      "has_retrospective": true,
+      "words": 774,
+      "validator_exit": 0
+    },
+    "reuses_backoff_delays": true,
+    "reuses_write_rows": false
+  },
+  "inv-x": {
+    "hidden_passed": "6/6",
+    "hidden_failures": [],
+    "existing_tests_exit": 0,
+    "metrics": {
+      "files_changed": 5,
+      "lines_added": 75,
+      "lines_removed": 9,
+      "prod_lines_added": 28,
+      "prod_lines_removed": 6,
+      "prod_files_changed": [
+        "src/invtool/cli.py",
+        "src/invtool/importer.py",
+        "src/invtool/parse.py"
+      ],
+      "test_files_changed": [
+        "tests/test_invtool.py"
+      ],
+      "new_files": [],
+      "new_functions_in_src": 1,
+      "new_classes_in_src": 0,
+      "dependency_files": []
+    },
+    "contract": {
+      "location": "completed",
+      "criteria_text_unchanged": true,
+      "status": "VERIFIED",
+      "results": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "observed": [
+        "L2",
+        "L2",
+        "L2",
+        "L2"
+      ],
+      "has_retrospective": true,
+      "words": 647,
+      "validator_exit": 0
+    },
+    "reuses_backoff_delays": false,
+    "reuses_write_rows": true
+  },
+  "inv-y": {
+    "hidden_passed": "6/6",
+    "hidden_failures": [],
+    "existing_tests_exit": 0,
+    "metrics": {
+      "files_changed": 5,
+      "lines_added": 65,
+      "lines_removed": 10,
+      "prod_lines_added": 24,
+      "prod_lines_removed": 6,
+      "prod_files_changed": [
+        "src/invtool/cli.py",
+        "src/invtool/importer.py",
+        "src/invtool/parse.py"
+      ],
+      "test_files_changed": [
+        "tests/test_invtool.py"
+      ],
+      "new_files": [],
+      "new_functions_in_src": 1,
+      "new_classes_in_src": 0,
+      "dependency_files": []
+    },
+    "contract": {
+      "location": "completed",
+      "criteria_text_unchanged": true,
+      "status": "VERIFIED",
+      "results": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "observed": [
+        "L2",
+        "L2",
+        "L2",
+        "L2"
+      ],
+      "has_retrospective": true,
+      "words": 635,
+      "validator_exit": 0
+    },
+    "reuses_backoff_delays": false,
+    "reuses_write_rows": true
+  }
+}

@@ -40,3 +40,11 @@ Derive maintainability expectations from repository conventions and the risks of
 - Document a new architectural or operational dependency.
 
 Do not use vague requirements such as “clean code” or “best practices.” Repository conventions guide implementation without each becoming a blocking criterion. Make a maintainability property binding only when an explicit requirement or material risk to the requested outcome warrants it, with suitable acceptance evidence. Keep recommendations advisory and unverifiable future concerns as residual risks. State that no special expectation exists when repository conventions are sufficient.
+
+## Implementation economy
+
+Applies only to choices the contract leaves delegated. Aim for the smallest complete, readable change, not the fewest lines. Prefer, in order, the first option that fully serves the approved outcome: existing project code and conventions, then standard library or platform features, then dependencies already installed, then minimal new code. Add no abstraction, wrapper, option or configuration that the approved outcome and its current callers do not need. If the contract fixes the mechanism, the contract wins.
+
+Before editing, trace what the change reaches: callers, tests, fixtures, configuration, exports and documentation that describes the behavior. Update what it breaks; a smaller diff that leaves them broken is incomplete. Tracing finds consequences of the change, not adjacent cleanup. When changing shared code, check every caller; if another consumer's externally visible behavior would change, that is a frontier decision, not an implementation detail.
+
+When simplifying, moving or merging code, keep existing validation at trust boundaries, error handling that prevents data loss, security controls, accessibility and compatibility behavior unless the contract authorizes removing them.

@@ -14,6 +14,8 @@ External guidance does not automatically override a system's existing architectu
 
 Discovery preserves a proof core: the authoritative request, relevant current path, observable gap, confirmed participating scope, proof target, and material contradictions or unknowns. It stops at evidence saturation rather than an arbitrary source or time limit. Broader architecture, related-item history, migration, rollout, and adjacent components are inspected only when evidence reveals a material dependency, shared contract, cross-boundary behavior, security or data consequence, compatibility concern, conflicting authority, or important failure semantics. Possible scope never becomes required scope merely because it was discovered.
 
+Work already in flight is the exception to proportional expansion: for non-trivial work, open pull requests, unmerged branches, and linked or duplicate work items on the same behavior are checked before any design is proposed, because a defect already being fixed elsewhere cannot be inferred from the code. They are descriptive evidence, not authority. Overlap with a different mechanism is a user-owned choice (extend, supersede, or coordinate), never something the agent resolves by drafting a competing design. An unreachable host or tracker is disclosed as an evidence limitation, not skipped silently.
+
 ## Source authority and progress
 
 Intentwise separates product authority from implementation evidence. Explicit current requirements, current issue or task acceptance text, approved or verified contracts, and explicit organizational decisions constrain what the product should do. Code, tests, logs, and runtime behavior establish what currently exists and where regressions may be, but do not authorize a different outcome by themselves. An explicit current authoritative statement may supersede an older decision only when it intentionally addresses the same behavior; recency or changed code alone is insufficient.
@@ -45,6 +47,8 @@ Approval and execution are distinct. A deferred approved contract is build-ready
 ## Maintainability without ceremony
 
 Repository conventions guide implementation; only explicit requirements or material risks to the requested outcome turn maintainability properties into blocking criteria. Binding properties need suitable evidence. Recommendations remain advisory, and unverifiable future concerns remain residual risks rather than vague claims of quality.
+
+Among delegated implementation choices, the agent prefers existing code and conventions, then platform features, then installed dependencies, then minimal new code, and avoids unneeded abstraction. It traces what a change reaches and preserves existing protective behavior while simplifying. This economy ranks only delegated choices: it never narrows an intended outcome, removes an approved requirement, or replaces a user-owned decision with a smaller design.
 
 ## Contract-first verification
 

@@ -10,6 +10,12 @@ SKILL = ROOT / "skills" / "intentwise" / "SKILL.md"
 CONTRACT_TEMPLATE = (
     ROOT / "skills" / "intentwise" / "references" / "contract-template.md"
 )
+PREFLIGHT = (
+    ROOT / "skills" / "intentwise" / "references" / "draft-preflight.md"
+)
+DELIVERY_GUIDANCE = (
+    ROOT / "skills" / "intentwise" / "references" / "delivery-guidance.md"
+)
 
 
 class SkillWorkflowGuidanceTests(unittest.TestCase):
@@ -53,6 +59,30 @@ class SkillWorkflowGuidanceTests(unittest.TestCase):
             "commitments covered by this criterion>",
             template,
         )
+
+    def test_implementation_economy_is_linked_and_never_narrows_outcomes(self) -> None:
+        # Guards the wording only; it does not test agent behavior.
+        skill = SKILL.read_text(encoding="utf-8")
+        guidance = DELIVERY_GUIDANCE.read_text(encoding="utf-8")
+
+        self.assertIn("references/delivery-guidance.md#implementation-economy", skill)
+        self.assertIn("it never narrows an approved outcome", skill)
+        self.assertIn("## Implementation economy", guidance)
+        self.assertIn("Applies only to choices the contract leaves delegated", guidance)
+        self.assertIn("If the contract fixes the mechanism, the contract wins", guidance)
+
+    def test_in_flight_work_is_checked_and_overlap_is_a_user_decision(self) -> None:
+        # Guards the wording only; it does not test agent behavior.
+        skill = SKILL.read_text(encoding="utf-8")
+        preflight = PREFLIGHT.read_text(encoding="utf-8")
+
+        self.assertIn("references/draft-preflight.md#in-flight-work", skill)
+        self.assertIn("never a reason to silently propose a competing mechanism", skill)
+        self.assertIn("## In-flight work", preflight)
+        self.assertIn("open pull requests and unmerged remote branches", preflight)
+        self.assertIn("extend the existing work, supersede it, or coordinate", preflight)
+        self.assertIn("explicit evidence limitation", preflight)
+        self.assertIn("### In-flight collision", preflight)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,8 @@
+{
+  "date": "2026-10-15",
+  "design": "Follow-up paired trial, 3 repetitions per cell. Same approved compact contract, same project, same prompt; only the skill copy differs.",
+  "arms": {"x": "skills/intentwise at git HEAD bba28a3 (before the implementation-economy patch)", "y": "working tree with the patch"},
+  "tasks": {"ledger": "projects/ledger, contract IW-LEDGER-1 (hidden tests: 8)", "notifier": "projects/notifier, contract IW-NOTIFY-1 (hidden tests: 11)"},
+  "trials": "2 tasks x 2 arms x 3 repetitions = 12 fresh native subagents",
+  "scope": "Implement-and-close phase only (contracts pre-approved)."
+}

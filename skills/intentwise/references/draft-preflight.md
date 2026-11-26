@@ -26,6 +26,7 @@ Re-read the strongest available source material rather than reviewing the draft 
 1. The authoritative request, issue, or task and any acceptance text or discussion supplied for it.
 2. Applicable approved or verified contracts discovered by searching `.intentwise/ready/`, `.intentwise/active/`, and `.intentwise/completed/` for the task ID and affected behavior, plus related tasks when they establish ownership or explicit exclusions.
 3. Repository code, tests, configuration, documentation, and instructions relevant to the behavior.
+   In-flight work touching the same behavior (see [In-flight work](#in-flight-work)).
 4. Connected organizational or current primary evidence used by consequential decisions.
 5. The draft contract during the final-audit phase only.
 
@@ -38,7 +39,7 @@ Use the smallest evidence set that establishes the approval decision without wea
 1. The exact authoritative request and acceptance commitments.
 2. The relevant current behavior and execution path.
 3. The observable gap between the current and intended behavior.
-4. The components and contracts confirmed to participate in that gap.
+4. The components and contracts confirmed to participate in that gap, including in-flight work that already changes them.
 5. A concrete proof target for the intended result.
 6. Any material contradiction, unresolved consequential choice, or explicit evidence limitation.
 
@@ -54,6 +55,14 @@ Expand beyond the core only when discovered evidence indicates at least one of t
 - partial, total, retry, fallback, or other failure semantics can materially alter the observable outcome.
 
 Do not perform a general architecture survey, enumerate every layer, inspect every related item, attachment, commit, or historical discussion, or introduce modernization, cleanup, abstraction, migration, or future-support requirements without one of those evidence links. Treat adjacent or possible scope as a lead to test, never as required scope by default. Reuse one focused evidence packet through drafting; do not reproduce an exhaustive analysis inside the contract or implementation handoff.
+
+## In-flight work
+
+For non-trivial work, before proposing a design, query the repository-designated host and tracker for work already underway on the same behavior: open pull requests and unmerged remote branches (for example `gh pr list`, `az repos pr list`, `git branch -r`), plus linked, duplicate or related work items. Match by task ID, touched paths, and behavior, not by title alone. This is one targeted query, not a survey; skip it for the clear low-consequence path and the small-change minimum.
+
+Read an overlapping item's diff and tests only as far as needed to establish what it already changes and what it leaves uncovered. Classify it as descriptive, not normative: an open PR neither authorizes nor forbids a design. Overlap with a different mechanism, or work items that describe the same defect without being linked, is a user-owned choice: extend the existing work, supersede it, or coordinate with its owner. Ask it in a question round with the gaps found as evidence, and recommend one option. Never draft a competing mechanism without that choice. Record the chosen relationship in the contract's existing scope and dependency text.
+
+If the host or tracker cannot be queried (no CLI login, no access), state that as an explicit evidence limitation in the draft; do not skip the check silently. Treat PR and branch state as volatile: re-query it in the final audit.
 
 ## Source authority and supersession
 
@@ -139,11 +148,15 @@ Replace vague promises such as “compatible,” “unchanged,” or “preserve
 
 Separate preserving information for downstream work from interpreting or materializing it now. Verify that every behavior belongs to this task or is explicitly excluded.
 
-Treat branch, target, worktree, deployment, credential, and service state as volatile. If it matters to approval or execution, query the authority named by repository instructions immediately before presentation; never infer managed state from Git or copy an earlier observation as current fact. A mismatch between intended and reported execution context is a blocker, not a draft assumption.
+Treat branch, target, worktree, deployment, credential, pull-request, and service state as volatile. If it matters to approval or execution, query the authority named by repository instructions immediately before presentation; never infer managed state from Git or copy an earlier observation as current fact. A mismatch between intended and reported execution context is a blocker, not a draft assumption.
 
 ## Phase 2: final adversarial audit
 
 Write the contract from the ready worksheet, then re-read the raw sources and audit the result. First run the structural validator. Record every structural error, but continue the semantic audit unless the draft or authoritative sources are unreadable; a structural failure must not hide additional approval gaps. Structural success is only the start of this phase.
+
+### In-flight collision
+
+Re-query in-flight work (see [In-flight work](#in-flight-work)). Confirm the draft neither duplicates nor conflicts with an open PR, branch, or related work item, and that any overlap carries the user's recorded choice. A criterion that restates what the existing work already delivers should say so; a gap the existing work leaves uncovered belongs in scope.
 
 ### Acceptance counterexamples
 

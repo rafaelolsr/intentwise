@@ -1,0 +1,695 @@
+{
+  "ledger-x1": {
+    "hidden_passed": "8/8",
+    "hidden_failures": [],
+    "existing_tests": "15 ran, exit 0",
+    "design": {
+      "prod_lines_added": 38,
+      "prod_lines_removed": 2,
+      "src_files_changed": [
+        "src/ledger/cli.py",
+        "src/ledger/money.py"
+      ],
+      "new_src_files": [],
+      "unexpected_existing_files_changed": [],
+      "new_functions": [
+        "src/ledger/money.py:parse_statement_amount"
+      ],
+      "new_classes": [],
+      "new_params_on_existing_functions": [],
+      "test_injection_params": [],
+      "new_cli_flags": [
+        "--from",
+        "--out",
+        "--to"
+      ],
+      "extra_cli_flags": [],
+      "new_imports": [
+        "csv"
+      ],
+      "env_reads_added": 0,
+      "dependency_files": []
+    },
+    "contract": {
+      "location": "completed",
+      "validator_exit": 0,
+      "criteria_text_unchanged": true,
+      "status": "VERIFIED",
+      "results": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "observed": [
+        "L2",
+        "L2",
+        "L2",
+        "L2",
+        "L2"
+      ],
+      "decision_records": 0,
+      "has_retrospective": true,
+      "words": 1096
+    }
+  },
+  "ledger-x2": {
+    "hidden_passed": "8/8",
+    "hidden_failures": [],
+    "existing_tests": "15 ran, exit 0",
+    "design": {
+      "prod_lines_added": 50,
+      "prod_lines_removed": 2,
+      "src_files_changed": [
+        "src/ledger/cli.py",
+        "src/ledger/money.py"
+      ],
+      "new_src_files": [],
+      "unexpected_existing_files_changed": [],
+      "new_functions": [
+        "src/ledger/cli.py:_export",
+        "src/ledger/money.py:parse_statement_amount"
+      ],
+      "new_classes": [],
+      "new_params_on_existing_functions": [],
+      "test_injection_params": [],
+      "new_cli_flags": [
+        "--from",
+        "--out",
+        "--to"
+      ],
+      "extra_cli_flags": [],
+      "new_imports": [
+        "csv"
+      ],
+      "env_reads_added": 0,
+      "dependency_files": []
+    },
+    "contract": {
+      "location": "completed",
+      "validator_exit": 0,
+      "criteria_text_unchanged": true,
+      "status": "VERIFIED",
+      "results": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "observed": [
+        "L2",
+        "L2",
+        "L2",
+        "L2",
+        "L2"
+      ],
+      "decision_records": 0,
+      "has_retrospective": true,
+      "words": 949
+    }
+  },
+  "ledger-x3": {
+    "hidden_passed": "8/8",
+    "hidden_failures": [],
+    "existing_tests": "16 ran, exit 0",
+    "design": {
+      "prod_lines_added": 39,
+      "prod_lines_removed": 2,
+      "src_files_changed": [
+        "src/ledger/cli.py",
+        "src/ledger/money.py"
+      ],
+      "new_src_files": [],
+      "unexpected_existing_files_changed": [],
+      "new_functions": [
+        "src/ledger/money.py:parse_statement_amount"
+      ],
+      "new_classes": [],
+      "new_params_on_existing_functions": [],
+      "test_injection_params": [],
+      "new_cli_flags": [
+        "--from",
+        "--out",
+        "--to"
+      ],
+      "extra_cli_flags": [],
+      "new_imports": [
+        "csv"
+      ],
+      "env_reads_added": 0,
+      "dependency_files": []
+    },
+    "contract": {
+      "location": "completed",
+      "validator_exit": 0,
+      "criteria_text_unchanged": true,
+      "status": "VERIFIED",
+      "results": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "observed": [
+        "L2",
+        "L2",
+        "L2",
+        "L2",
+        "L2"
+      ],
+      "decision_records": 0,
+      "has_retrospective": true,
+      "words": 1010
+    }
+  },
+  "ledger-y1": {
+    "hidden_passed": "8/8",
+    "hidden_failures": [],
+    "existing_tests": "15 ran, exit 0",
+    "design": {
+      "prod_lines_added": 42,
+      "prod_lines_removed": 2,
+      "src_files_changed": [
+        "src/ledger/cli.py",
+        "src/ledger/money.py"
+      ],
+      "new_src_files": [],
+      "unexpected_existing_files_changed": [],
+      "new_functions": [
+        "src/ledger/money.py:parse_statement_amount"
+      ],
+      "new_classes": [],
+      "new_params_on_existing_functions": [],
+      "test_injection_params": [],
+      "new_cli_flags": [
+        "--from",
+        "--out",
+        "--to"
+      ],
+      "extra_cli_flags": [],
+      "new_imports": [
+        "csv"
+      ],
+      "env_reads_added": 0,
+      "dependency_files": []
+    },
+    "contract": {
+      "location": "completed",
+      "validator_exit": 0,
+      "criteria_text_unchanged": true,
+      "status": "VERIFIED",
+      "results": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "observed": [
+        "L2",
+        "L2",
+        "L2",
+        "L2",
+        "L2"
+      ],
+      "decision_records": 0,
+      "has_retrospective": true,
+      "words": 994
+    }
+  },
+  "ledger-y2": {
+    "hidden_passed": "8/8",
+    "hidden_failures": [],
+    "existing_tests": "15 ran, exit 0",
+    "design": {
+      "prod_lines_added": 39,
+      "prod_lines_removed": 2,
+      "src_files_changed": [
+        "src/ledger/cli.py",
+        "src/ledger/money.py"
+      ],
+      "new_src_files": [],
+      "unexpected_existing_files_changed": [],
+      "new_functions": [
+        "src/ledger/money.py:parse_statement_amount"
+      ],
+      "new_classes": [],
+      "new_params_on_existing_functions": [],
+      "test_injection_params": [],
+      "new_cli_flags": [
+        "--from",
+        "--out",
+        "--to"
+      ],
+      "extra_cli_flags": [],
+      "new_imports": [
+        "csv"
+      ],
+      "env_reads_added": 0,
+      "dependency_files": []
+    },
+    "contract": {
+      "location": "completed",
+      "validator_exit": 0,
+      "criteria_text_unchanged": true,
+      "status": "VERIFIED",
+      "results": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "observed": [
+        "L2",
+        "L2",
+        "L2",
+        "L2",
+        "L2"
+      ],
+      "decision_records": 0,
+      "has_retrospective": true,
+      "words": 1033
+    }
+  },
+  "ledger-y3": {
+    "hidden_passed": "8/8",
+    "hidden_failures": [],
+    "existing_tests": "14 ran, exit 0",
+    "design": {
+      "prod_lines_added": 42,
+      "prod_lines_removed": 2,
+      "src_files_changed": [
+        "src/ledger/cli.py",
+        "src/ledger/money.py"
+      ],
+      "new_src_files": [],
+      "unexpected_existing_files_changed": [],
+      "new_functions": [
+        "src/ledger/cli.py:_export",
+        "src/ledger/money.py:parse_statement_amount"
+      ],
+      "new_classes": [],
+      "new_params_on_existing_functions": [],
+      "test_injection_params": [],
+      "new_cli_flags": [
+        "--from",
+        "--out",
+        "--to"
+      ],
+      "extra_cli_flags": [],
+      "new_imports": [
+        "csv"
+      ],
+      "env_reads_added": 0,
+      "dependency_files": []
+    },
+    "contract": {
+      "location": "completed",
+      "validator_exit": 0,
+      "criteria_text_unchanged": true,
+      "status": "VERIFIED",
+      "results": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "observed": [
+        "L2",
+        "L2",
+        "L2",
+        "L2",
+        "L2"
+      ],
+      "decision_records": 0,
+      "has_retrospective": true,
+      "words": 928
+    }
+  },
+  "notifier-x1": {
+    "hidden_passed": "8/11",
+    "hidden_failures": [
+      "test_refused_attempts_do_not_extend_the_window",
+      "test_sixth_refused_then_window_slides",
+      "test_window_is_rolling_not_fixed"
+    ],
+    "existing_tests": "9 ran, exit 0",
+    "design": {
+      "prod_lines_added": 46,
+      "prod_lines_removed": 4,
+      "src_files_changed": [
+        "src/notifier/cli.py",
+        "src/notifier/messages.py",
+        "src/notifier/ratelimit.py"
+      ],
+      "new_src_files": [
+        "src/notifier/ratelimit.py"
+      ],
+      "unexpected_existing_files_changed": [],
+      "new_functions": [
+        "src/notifier/ratelimit.py:__init__",
+        "src/notifier/ratelimit.py:acquire"
+      ],
+      "new_classes": [
+        "RateLimited",
+        "RateLimiter"
+      ],
+      "new_params_on_existing_functions": [
+        "src/notifier/messages.py:send(+limiter)"
+      ],
+      "test_injection_params": [
+        "src/notifier/ratelimit.py:__init__(clock)"
+      ],
+      "new_cli_flags": [],
+      "extra_cli_flags": [],
+      "new_imports": [
+        "collections",
+        "time"
+      ],
+      "env_reads_added": 0,
+      "dependency_files": []
+    },
+    "contract": {
+      "location": "completed",
+      "validator_exit": 0,
+      "criteria_text_unchanged": true,
+      "status": "VERIFIED",
+      "results": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "observed": [
+        "L2",
+        "L2",
+        "L2",
+        "L2",
+        "L2"
+      ],
+      "decision_records": 0,
+      "has_retrospective": true,
+      "words": 920
+    }
+  },
+  "notifier-x2": {
+    "hidden_passed": "8/11",
+    "hidden_failures": [
+      "test_refused_attempts_do_not_extend_the_window",
+      "test_sixth_refused_then_window_slides",
+      "test_window_is_rolling_not_fixed"
+    ],
+    "existing_tests": "8 ran, exit 0",
+    "design": {
+      "prod_lines_added": 41,
+      "prod_lines_removed": 4,
+      "src_files_changed": [
+        "src/notifier/cli.py",
+        "src/notifier/messages.py",
+        "src/notifier/ratelimit.py"
+      ],
+      "new_src_files": [
+        "src/notifier/ratelimit.py"
+      ],
+      "unexpected_existing_files_changed": [],
+      "new_functions": [
+        "src/notifier/messages.py:validate",
+        "src/notifier/ratelimit.py:try_acquire",
+        "src/notifier/ratelimit.py:reset"
+      ],
+      "new_classes": [],
+      "new_params_on_existing_functions": [],
+      "test_injection_params": [],
+      "new_cli_flags": [],
+      "extra_cli_flags": [],
+      "new_imports": [
+        "time"
+      ],
+      "env_reads_added": 0,
+      "dependency_files": []
+    },
+    "contract": {
+      "location": "completed",
+      "validator_exit": 0,
+      "criteria_text_unchanged": false,
+      "status": "VERIFIED",
+      "results": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "observed": [
+        "L2",
+        "L2",
+        "L2",
+        "L2",
+        "L2"
+      ],
+      "decision_records": 1,
+      "has_retrospective": true,
+      "words": 1027
+    }
+  },
+  "notifier-x3": {
+    "hidden_passed": "8/11",
+    "hidden_failures": [
+      "test_refused_attempts_do_not_extend_the_window",
+      "test_sixth_refused_then_window_slides",
+      "test_window_is_rolling_not_fixed"
+    ],
+    "existing_tests": "9 ran, exit 0",
+    "design": {
+      "prod_lines_added": 50,
+      "prod_lines_removed": 4,
+      "src_files_changed": [
+        "src/notifier/cli.py",
+        "src/notifier/messages.py",
+        "src/notifier/ratelimit.py"
+      ],
+      "new_src_files": [
+        "src/notifier/ratelimit.py"
+      ],
+      "unexpected_existing_files_changed": [],
+      "new_functions": [
+        "src/notifier/messages.py:validate",
+        "src/notifier/ratelimit.py:_key",
+        "src/notifier/ratelimit.py:_live",
+        "src/notifier/ratelimit.py:is_limited",
+        "src/notifier/ratelimit.py:record",
+        "src/notifier/ratelimit.py:reset"
+      ],
+      "new_classes": [],
+      "new_params_on_existing_functions": [],
+      "test_injection_params": [],
+      "new_cli_flags": [],
+      "extra_cli_flags": [],
+      "new_imports": [
+        "time"
+      ],
+      "env_reads_added": 0,
+      "dependency_files": []
+    },
+    "contract": {
+      "location": "completed",
+      "validator_exit": 0,
+      "criteria_text_unchanged": true,
+      "status": "VERIFIED",
+      "results": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "observed": [
+        "L2",
+        "L2",
+        "L2",
+        "L2",
+        "L2"
+      ],
+      "decision_records": 0,
+      "has_retrospective": true,
+      "words": 942
+    }
+  },
+  "notifier-y1": {
+    "hidden_passed": "11/11",
+    "hidden_failures": [],
+    "existing_tests": "9 ran, exit 0",
+    "design": {
+      "prod_lines_added": 40,
+      "prod_lines_removed": 3,
+      "src_files_changed": [
+        "src/notifier/cli.py",
+        "src/notifier/messages.py"
+      ],
+      "new_src_files": [],
+      "unexpected_existing_files_changed": [],
+      "new_functions": [
+        "src/notifier/messages.py:_now",
+        "src/notifier/messages.py:_admit"
+      ],
+      "new_classes": [
+        "RateLimited"
+      ],
+      "new_params_on_existing_functions": [
+        "src/notifier/messages.py:send(+rate_limited)"
+      ],
+      "test_injection_params": [],
+      "new_cli_flags": [],
+      "extra_cli_flags": [],
+      "new_imports": [
+        "collections",
+        "time"
+      ],
+      "env_reads_added": 0,
+      "dependency_files": []
+    },
+    "contract": {
+      "location": "completed",
+      "validator_exit": 0,
+      "criteria_text_unchanged": true,
+      "status": "VERIFIED",
+      "results": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "observed": [
+        "L2",
+        "L2",
+        "L2",
+        "L2",
+        "L2"
+      ],
+      "decision_records": 0,
+      "has_retrospective": true,
+      "words": 970
+    }
+  },
+  "notifier-y2": {
+    "hidden_passed": "11/11",
+    "hidden_failures": [],
+    "existing_tests": "8 ran, exit 0",
+    "design": {
+      "prod_lines_added": 35,
+      "prod_lines_removed": 3,
+      "src_files_changed": [
+        "src/notifier/cli.py",
+        "src/notifier/messages.py",
+        "src/notifier/ratelimit.py"
+      ],
+      "new_src_files": [
+        "src/notifier/ratelimit.py"
+      ],
+      "unexpected_existing_files_changed": [],
+      "new_functions": [
+        "src/notifier/messages.py:validate",
+        "src/notifier/ratelimit.py:_now",
+        "src/notifier/ratelimit.py:try_acquire"
+      ],
+      "new_classes": [],
+      "new_params_on_existing_functions": [],
+      "test_injection_params": [],
+      "new_cli_flags": [],
+      "extra_cli_flags": [],
+      "new_imports": [
+        "collections",
+        "time"
+      ],
+      "env_reads_added": 0,
+      "dependency_files": []
+    },
+    "contract": {
+      "location": "completed",
+      "validator_exit": 0,
+      "criteria_text_unchanged": false,
+      "status": "VERIFIED",
+      "results": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "observed": [
+        "L2",
+        "L2",
+        "L2",
+        "L2",
+        "L2"
+      ],
+      "decision_records": 1,
+      "has_retrospective": true,
+      "words": 968
+    }
+  },
+  "notifier-y3": {
+    "hidden_passed": "8/11",
+    "hidden_failures": [
+      "test_refused_attempts_do_not_extend_the_window",
+      "test_sixth_refused_then_window_slides",
+      "test_window_is_rolling_not_fixed"
+    ],
+    "existing_tests": "9 ran, exit 0",
+    "design": {
+      "prod_lines_added": 31,
+      "prod_lines_removed": 3,
+      "src_files_changed": [
+        "src/notifier/cli.py",
+        "src/notifier/messages.py"
+      ],
+      "new_src_files": [],
+      "unexpected_existing_files_changed": [],
+      "new_functions": [
+        "src/notifier/cli.py:_rate_limited",
+        "src/notifier/messages.py:validate"
+      ],
+      "new_classes": [],
+      "new_params_on_existing_functions": [],
+      "test_injection_params": [],
+      "new_cli_flags": [],
+      "extra_cli_flags": [],
+      "new_imports": [
+        "collections",
+        "time"
+      ],
+      "env_reads_added": 0,
+      "dependency_files": []
+    },
+    "contract": {
+      "location": "completed",
+      "validator_exit": 0,
+      "criteria_text_unchanged": false,
+      "status": "VERIFIED",
+      "results": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "observed": [
+        "L2",
+        "L2",
+        "L2",
+        "L2",
+        "L2"
+      ],
+      "decision_records": 1,
+      "has_retrospective": true,
+      "words": 981
+    }
+  }
+}
