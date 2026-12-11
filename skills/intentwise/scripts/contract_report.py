@@ -6,7 +6,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from validate_contract import STATUS_RE, _mask_fenced_code  # noqa: E402
+from validate_contract import HEADING_RE, STATUS_RE, _mask_fenced_code  # noqa: E402
 
 
 def load_all(folder):
@@ -19,9 +19,9 @@ def load_all(folder):
 def titles(folder):
     out = []
     for text in load_all(folder):
-        for line in _mask_fenced_code(text).splitlines():
-            if line.startswith("# "):
-                out.append(line[2:])
+        for match in HEADING_RE.finditer(_mask_fenced_code(text)):
+            if len(match.group(1)) == 1:
+                out.append(match.group(2))
                 break
     return out
 

@@ -30,6 +30,11 @@ class ContractReportTests(unittest.TestCase):
             (Path(tmp) / "a.md").write_text("```md\n# Example\n```\n# Real title\n")
             self.assertEqual(contract_report.titles(tmp), ["Real title"])
 
+    def test_titles_accept_tab_separated_heading(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            (Path(tmp) / "a.md").write_text("#\tTabbed title\n## Sub\n")
+            self.assertEqual(contract_report.titles(tmp), ["Tabbed title"])
+
 
 if __name__ == "__main__":
     unittest.main()
