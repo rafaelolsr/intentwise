@@ -10,6 +10,8 @@ from validate_contract import HEADING_RE, STATUS_RE, _mask_fenced_code  # noqa: 
 
 
 def load_all(folder):
+    if not Path(folder).is_dir():
+        raise NotADirectoryError(f"not a directory: {folder}")
     result = []
     for p in Path(folder).glob("*.md"):
         result.append(p.read_text())

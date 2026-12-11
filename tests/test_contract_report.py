@@ -35,6 +35,11 @@ class ContractReportTests(unittest.TestCase):
             (Path(tmp) / "a.md").write_text("#\tTabbed title\n## Sub\n")
             self.assertEqual(contract_report.titles(tmp), ["Tabbed title"])
 
+    def test_missing_folder_raises(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            with self.assertRaises(NotADirectoryError):
+                contract_report.titles(Path(tmp) / "missing")
+
 
 if __name__ == "__main__":
     unittest.main()
