@@ -25,6 +25,11 @@ class ContractReportTests(unittest.TestCase):
             self.assertEqual(sum(counts.values()), 1)
             self.assertNotIn("DRAFT", counts)
 
+    def test_titles_ignore_fenced_headings(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            (Path(tmp) / "a.md").write_text("```md\n# Example\n```\n# Real title\n")
+            self.assertEqual(contract_report.titles(tmp), ["Real title"])
+
 
 if __name__ == "__main__":
     unittest.main()

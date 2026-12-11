@@ -19,7 +19,7 @@ def load_all(folder):
 def titles(folder):
     out = []
     for text in load_all(folder):
-        for line in text.splitlines():
+        for line in _mask_fenced_code(text).splitlines():
             if line.startswith("# "):
                 out.append(line[2:])
                 break
