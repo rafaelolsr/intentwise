@@ -1,11 +1,13 @@
 from __future__ import annotations
 
 import importlib.util
+import sys
 import tempfile
 import unittest
 from pathlib import Path
 
 SCRIPT = Path(__file__).resolve().parents[1] / "skills" / "intentwise" / "scripts" / "contract_stats.py"
+sys.path.insert(0, str(SCRIPT.parent))
 spec = importlib.util.spec_from_file_location("contract_stats", SCRIPT)
 stats = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(stats)
@@ -27,6 +29,12 @@ class ContractStatsTests(unittest.TestCase):
     def test_completion_ratio(self):
         self.assertEqual(stats.completion_ratio(TEXT), 0.25)
         self.assertEqual(stats.completion_ratio("no checklist here"), 0.0)
+
+    def test_fenced_code_and_uppercase_x(self):
+        fenced = "## Real\n```\n## Not a heading\n- [ ] not a task\n```\n- [X] done\n- [ ] open\n"
+        self.assertEqual(stats.count_sections(fenced), 1)
+        self.assertEqual(stats.first_checklist_items(fenced), ["done", "open"])
+        self.assertEqual(stats.completion_ratio(fenced), 0.5)
 
     def test_read_contract_reports_missing_files(self):
         with tempfile.TemporaryDirectory() as tmp:
