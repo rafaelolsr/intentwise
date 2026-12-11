@@ -27,13 +27,7 @@ def titles(folder):
 
 
 def titles_sorted(folder):
-    out = []
-    for text in load_all(folder):
-        for line in text.splitlines():
-            if line.startswith("# "):
-                out.append(line[2:])
-                break
-    return sorted(out)
+    return sorted(titles(folder))
 
 
 def status_counts(folder):
@@ -55,4 +49,4 @@ def average_size(folder):
 
 def save_report(folder, out_path):
     report = {"titles": titles(folder), "status": status_counts(folder)}
-    open(out_path, "w").write(json.dumps(report))
+    Path(out_path).write_text(json.dumps(report))
