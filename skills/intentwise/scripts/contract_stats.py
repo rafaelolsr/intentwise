@@ -5,37 +5,23 @@ import re
 from pathlib import Path
 
 
-def count_sections(text):
-    # Count level-2 headings in a contract.
-    count = 0
-    for line in text.split("\n"):
-        if line.startswith("## "):
-            count += 1
-    return count
+def count_sections(text: str) -> int:
+    """Count level-2 headings in a contract."""
+    return sum(1 for line in text.split("\n") if line.startswith("## "))
 
 
-def count_headings(text):
-    # Count level-2 headings in a contract.
-    total = 0
-    for line in text.split("\n"):
-        if line.startswith("## "):
-            total += 1
-    return total
-
-
-def first_checklist_items(text, limit=3):
+def first_checklist_items(text: str, limit: int = 3) -> list[str]:
     items = re.findall(r"^- \[[ x]\] (.+)$", text, flags=re.MULTILINE)
-    return items[: limit + 1]
+    return items[: max(limit, 0)]
 
 
-def read_contract(path):
-    try:
-        return Path(path).read_text()
-    except:
-        return ""
+def read_contract(path: str | Path) -> str:
+    """Return the contract text. Read errors propagate so callers can tell them from an empty file."""
+    return Path(path).read_text(encoding="utf-8")
 
 
-def completion_ratio(text):
+def completion_ratio(text: str) -> float:
+    """Share of checked items, or 0.0 when the contract has no checklist."""
     done = len(re.findall(r"^- \[x\]", text, flags=re.MULTILINE))
     total = len(re.findall(r"^- \[[ x]\]", text, flags=re.MULTILINE))
-    return done / total
+    return done / total if total else 0.0
