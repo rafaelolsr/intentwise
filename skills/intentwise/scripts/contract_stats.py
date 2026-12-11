@@ -11,6 +11,7 @@ def count_sections(text: str) -> int:
 
 
 def first_checklist_items(text: str, limit: int = 3) -> list[str]:
+    """Return up to `limit` checklist item texts, checked or not, in document order."""
     items = re.findall(r"^- \[[ x]\] (.+)$", text, flags=re.MULTILINE)
     return items[: max(limit, 0)]
 
