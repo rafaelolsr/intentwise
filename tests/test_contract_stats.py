@@ -36,6 +36,12 @@ class ContractStatsTests(unittest.TestCase):
         self.assertEqual(stats.first_checklist_items(fenced), ["done", "open"])
         self.assertEqual(stats.completion_ratio(fenced), 0.5)
 
+    def test_other_bullets_tabs_and_malformed_markers(self):
+        text = "##\tTabbed\n### Deeper\n* [x] star\n+ [ ] plus\n- [x]nospace\n"
+        self.assertEqual(stats.count_sections(text), 1)
+        self.assertEqual(stats.first_checklist_items(text), ["star", "plus"])
+        self.assertEqual(stats.completion_ratio(text), 0.5)
+
     def test_read_contract_reports_missing_files(self):
         with tempfile.TemporaryDirectory() as tmp:
             good = Path(tmp) / "c.md"
